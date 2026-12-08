@@ -58,8 +58,8 @@
       if(part!=='*'){node.append(document.createTextNode(part));continue;}
       const star=svg?document.createElementNS(node.namespaceURI,'tspan'):document.createElement('span');
       star.textContent='*';star.style.cssText='font-family:"Course Traffic Symbols",Consolas,monospace;font-size:150%;font-weight:700';
-      if(svg){star.setAttribute('dominant-baseline','central');star.setAttribute('baseline-shift','-.12em');star.setAttribute('textLength',String(parseFloat(getComputedStyle(node).fontSize)*.68));star.setAttribute('lengthAdjust','spacingAndGlyphs');}
-      else star.style.cssText+=';display:inline-block;width:.453em;text-align:center;line-height:0;vertical-align:middle;position:relative;top:.12em;letter-spacing:-.147em';
+      if(svg){star.setAttribute('dominant-baseline','auto');star.setAttribute('alignment-baseline','baseline');star.setAttribute('baseline-shift','-.2em');star.setAttribute('textLength',String(parseFloat(getComputedStyle(node).fontSize)*.68));star.setAttribute('lengthAdjust','spacingAndGlyphs');}
+      else star.style.cssText+=';display:inline-block;width:.453em;text-align:center;line-height:0;vertical-align:baseline;position:relative;top:.2em;letter-spacing:-.147em';
       node.append(star);
     }
   }
