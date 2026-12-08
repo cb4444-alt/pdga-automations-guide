@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#141c29"><meta name="description" content="Follow groups around a disc golf course. Find a PDGA event or enter its event ID to open Course Traffic.">
+  <title>Course Traffic</title><link rel="icon" href="assets/traffic.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+  <link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="./" aria-label="Course Traffic home"><img src="assets/traffic.svg" alt="" width="25" height="30"><span>COURSE TRAFFIC<small>Follow the round.</small></span></a><button id="theme" class="quiet" aria-pressed="true">Dark mode</button></header>
+  <main class="shell">
+    <section class="intro"><p class="eyebrow">A clearer view of the course</p><h1>Find your event.<br>Follow every group.</h1><p class="lede">Live course tracks, player search, and a view of how the round is moving. Open any PDGA event by its number or find one below.</p></section>
+    <form id="search-form" class="search-form"><label for="event-search">Event ID or event name</label><div class="search-line"><input id="event-search" type="search" inputmode="search" autocomplete="off" placeholder="e.g. 108656 or Albuquerque"><button type="submit" id="find">Find event</button></div><p class="hint">A PDGA event link works too.</p></form>
+    <p id="message" role="status" aria-live="polite"></p>
+    <section id="viewer" hidden aria-label="Course Traffic event"><div class="viewer-heading"><button id="back" class="quiet">Find another event</button><a id="pdga-link" target="_blank" rel="noopener noreferrer">PDGA Live</a></div><div id="track-mount"></div><p class="data-note">Positions are estimated from recorded scores, not GPS. This public viewer cannot verify private Tournament Manager scorecards. Historical timing is shown only when supported by recorded data.</p></section>
+    <section id="discovery" aria-labelledby="events-heading"><div class="section-heading"><h2 id="events-heading">Live &amp; recent events</h2><button id="reload" class="quiet">Refresh list</button></div><div class="filters" role="group" aria-label="Event type"><button data-filter="all" aria-pressed="true">All events</button><button data-filter="today" aria-pressed="false">Scheduled today</button><button data-filter="league" aria-pressed="false">Leagues</button></div><p id="event-count" class="hint"></p><div id="event-list" class="event-list" aria-live="polite"></div></section>
+    <footer class="site-footer"><span>Course Traffic · Independent event viewer</span><span>Public scoring data from PDGA Live. Scheduled dates do not confirm that play is underway.</span></footer>
+  </main>
+  <script src="assets/tz.js"></script><script src="assets/scorecard-stacks.js"></script><script src="assets/play-times.js"></script><script src="assets/dnf-review.js"></script><script src="assets/course-tracker.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,7 @@
+Offline timezone lookup: @photostructure/tz-lookup (browser tz.js).
+Source: https://github.com/photostructure/tz-lookup
+Retrieved 2026-11-05 from the main branch. License: CC0-1.0 (see LICENSE).
+tz.js SHA-256: A08388E1EE9286A80F5D00614F8BDD2024E8399E114559D3D2611E2EEE6499A0
+
+Used only when the event API does not supply a valid time zone. Coordinate-based
+lookup is approximate near time-zone boundaries. An explicit API zone takes priority.
